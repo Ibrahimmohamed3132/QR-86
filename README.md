@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="QR86V6_INTRO_POSTER.png" alt="QR-86 — QR Code Generator in Pure 8086 Assembly" width="100%">
+  <img src="QR86-Poster.jpg" alt="QR-86 — QR Code Generator in Pure 8086 Assembly" width="100%">
 </p>
 
 <h1 align="center">QR-86</h1>
@@ -97,23 +97,23 @@ Mouse support is included when an INT 33h driver is present: click panel actions
 
 ## Build and Run
 
-Use an English-only folder path and the DOS 8.3 file name `QR86V6.ASM`.
+Use an English-only folder path and the DOS 8.3 file name `QR86.ASM`.
 
 ```text
-TASM QR86V6.ASM
-TLINK QR86V6.OBJ
-QR86V6.EXE
+TASM QR86.ASM
+TLINK QR86.OBJ
+QR86.EXE
 ```
 
-In GUI Turbo Assembler, open `QR86V6.ASM` and press the green **Run** triangle. If an **Unbuilt Code** prompt appears, choose **Yes**.
+In GUI Turbo Assembler, open `QR86.ASM` and press the green **Run** triangle. If an **Unbuilt Code** prompt appears, choose **Yes**.
 
 ### Command line
 
 ```text
-QR86V6.EXE "Hello"          display the QR
-QR86V6.EXE /B "Hello"       headless numbered BMP save, then exit
-QR86V6.EXE /S "Hello"       alias for /B
-QR86V6.EXE /L NAMES.TXT     batch: one BMP per non-empty line
+QR86.EXE "Hello"            display the QR
+QR86.EXE /B "Hello"         headless numbered BMP save, then exit
+QR86.EXE /S "Hello"         alias for /B
+QR86.EXE /L NAMES.TXT       batch: one BMP per non-empty line
 ```
 
 `ERRORLEVEL`: `0` success, `1` empty/too-long/invalid, `2` file error.
@@ -133,8 +133,8 @@ QR86V6.EXE /L NAMES.TXT     batch: one BMP per non-empty line
 
 | File | Description |
 |---|---|
-| `QR86V6.ASM` | The complete program — 9,074 lines of pure 8086 Assembly |
-| `QR86V6_INTRO_POSTER.png` | Project poster |
+| `QR86.ASM` | The complete program — 9,074 lines of pure 8086 Assembly |
+| `QR86-Poster.jpg` | Project poster |
 | `NAMES.TXT` | Sample batch input for `/L` mode |
 | `TEST_LOG.md` | Verification log and test results |
 
