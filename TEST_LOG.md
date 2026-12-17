@@ -1,6 +1,6 @@
 # QR-86 V6 Test Log
 
-Candidate: `QR86V6.ASM`, 8796 lines, MD5 `6b88a0105f7abe75d06f0ad641bdcaa7`
+Candidate: `QR86.ASM`, 8796 lines, MD5 `6b88a0105f7abe75d06f0ad641bdcaa7`
 (after the explicit TASM far-jump fix described at the end of this log).
 Original `QR86V5.ASM` untouched, MD5 `fbd3af599324006e366c51253d3ed8ce`
 (matches baseline backup).
@@ -14,7 +14,7 @@ Original `QR86V5.ASM` untouched, MD5 `fbd3af599324006e366c51253d3ed8ce`
 - 721 short conditional/loop instructions; maximum absolute displacement
   125 bytes (limit 127), largest `JE CliNoText`. A 127-byte SVG jump was
   trampolined down before this audit.
-- DOS 8.3 name: QR86V6.ASM. Real TASM 4.1 + TLINK build still unproven.
+- DOS 8.3 name: QR86.ASM. Real TASM 4.1 + TLINK build still unproven.
 
 ## Python mirror / mathematics
 
@@ -103,7 +103,7 @@ Original `QR86V5.ASM` untouched, MD5 `fbd3af599324006e366c51253d3ed8ce`
 ## Real TASM 4.1 jump failure and fix (2026-12-17)
 
 - Himaa built the 8500-line candidate on real TASM 4.1 with
-  `TASM /ml /z /zi QR86V6.ASM`. TASM reported 101 visible
+  `TASM /ml /z /zi QR86.ASM`. TASM reported 101 visible
   `Relative jump out of range` errors before `Too many errors or warnings`;
   the first was line 406 `JE InputReady` (00A8h too far) and the last visible
   was line 6638 `JE ClockReturn`. No other error class was shown.
